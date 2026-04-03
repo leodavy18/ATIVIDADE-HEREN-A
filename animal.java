@@ -98,7 +98,7 @@ class Arara extends Ave {
 }
 
 // CLASSE MAIN
-public class AtividadeAnimais {
+public class animal {
     public static void main(String[] args) {
         // Objetos com nomes de variáveis em inglês e valores em português
         Cachorro myDog = new Cachorro("Juninho");
